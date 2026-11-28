@@ -7,7 +7,8 @@ The goal of this repo is to document what I learn by completing the exercises.
 
 ## Labs
 
-| Folder           | Topic                                        |
-| ---------------- | -------------------------------------------- |
-| `julia_intro/` | Introduction to Julia                        |
-| `monte_carlo/` | Monte Carlo integration, importance sampling |
+| Folder            | Topic                                                  |
+| ----------------- | ------------------------------------------------------ |
+| `julia_intro/`  | Introduction to Julia                                  |
+| `monte_carlo/`  | Monte Carlo integration, importance sampling           |
+| `solar_system/` | Earth–Sun orbit: Euler vs Velocity Verlet integration |
